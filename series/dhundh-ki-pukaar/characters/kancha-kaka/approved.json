@@ -1,0 +1,10 @@
+{
+  "character": "kancha-kaka",
+  "approved": true,
+  "approved_date": "2026-12-28",
+  "source": "accepted EP01 renderer copy; inherited visual approval",
+  "files": {
+    "portrait.png": "B37DD9EA4CC3FF003678872834E1CF0E00735A4DA2E325E45C0AB36ECAB183FA",
+    "closeup.png": "73BDD281817C2DCF4BABAB435B034F28D2C8805726AA73BCB37E2C8D4BDD05CC"
+  }
+}

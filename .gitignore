@@ -1,0 +1,45 @@
+# Local environments and downloaded models
+.venv/
+.models/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Scratch, benchmark copies and local tooling
+.tmp/
+_benchmarks/
+.github/modernize/
+tmp*/
+*.tmp
+*.bak
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets and logs
+.env
+.env.*
+*.log
+
+# Temporary/test series created during development or tests
+series/zz-*/
+
+# Generated episode artifacts stay local; keep only the directory marker
+series/*/episodes/*/generated/*
+!series/*/episodes/*/generated/.gitkeep
+
+# Rendered media stays local (raw voiceover MP3s remain tracked)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.flac
+*.m4a

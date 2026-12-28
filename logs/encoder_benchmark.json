@@ -1,0 +1,56 @@
+{
+  "series": "dhundh-ki-pukaar",
+  "episode": "ep01",
+  "frames": 90,
+  "resolution": "1920x1080",
+  "fps": 30,
+  "spans": [
+    [
+      0.8,
+      30
+    ],
+    [
+      21.8,
+      30
+    ],
+    [
+      32.6,
+      30
+    ]
+  ],
+  "results": [
+    {
+      "name": "nvenc_p5_cq19",
+      "codec": "h264_nvenc",
+      "ok": true,
+      "encode_s": 0.74,
+      "encode_fps": 121.55,
+      "file_size_bytes": 6326075,
+      "bitrate_kbps": 16869.5,
+      "decode_ok": true,
+      "ssim_all": 0.981645
+    },
+    {
+      "name": "nvenc_p4_cq18",
+      "codec": "h264_nvenc",
+      "ok": true,
+      "encode_s": 0.587,
+      "encode_fps": 153.3,
+      "file_size_bytes": 6552424,
+      "bitrate_kbps": 17473.1,
+      "decode_ok": true,
+      "ssim_all": 0.981918
+    },
+    {
+      "name": "libx264_medium_crf18",
+      "codec": "libx264",
+      "ok": true,
+      "encode_s": 2.507,
+      "encode_fps": 35.89,
+      "file_size_bytes": 4155500,
+      "bitrate_kbps": 11081.3,
+      "decode_ok": true,
+      "ssim_all": 0.979595
+    }
+  ]
+}

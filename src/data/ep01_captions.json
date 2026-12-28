@@ -1,0 +1,633 @@
+[
+  {
+    "start": 0.08,
+    "end": 3.1,
+    "chunks": [
+      [
+        {
+          "text": "Bhimkhola",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "Tea",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "Estate",
+          "colour": "amber",
+          "bold": true
+        }
+      ],
+      [
+        {
+          "text": "ke",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "is",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "purane",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "bungalow",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "mein…",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 3.34,
+    "end": 5.29,
+    "chunks": [
+      [
+        {
+          "text": "us",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "raat",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "sirf",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "CHAAR",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "log",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "zinda",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "the.",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 5.5,
+    "end": 5.8,
+    "chunks": [
+      [
+        {
+          "text": "Main.",
+          "colour": "amber",
+          "bold": true
+        }
+      ]
+    ]
+  },
+  {
+    "start": 5.92,
+    "end": 6.78,
+    "chunks": [
+      [
+        {
+          "text": "Meri",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Mina",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "Mashi.",
+          "colour": "amber",
+          "bold": true
+        }
+      ]
+    ]
+  },
+  {
+    "start": 6.9,
+    "end": 8.44,
+    "chunks": [
+      [
+        {
+          "text": "Purane",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "caretaker",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Kancha",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "Kaka.",
+          "colour": "amber",
+          "bold": true
+        }
+      ]
+    ]
+  },
+  {
+    "start": 8.56,
+    "end": 10.36,
+    "chunks": [
+      [
+        {
+          "text": "Aur",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "kaam",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "karne",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "wala",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "ladka",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "Pemba.",
+          "colour": "amber",
+          "bold": true
+        }
+      ]
+    ]
+  },
+  {
+    "start": 11.18,
+    "end": 12.07,
+    "chunks": [
+      [
+        {
+          "text": "CHAAR",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "log.",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 12.2,
+    "end": 13.06,
+    "chunks": [
+      [
+        {
+          "text": "CHAAR",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "bistar.",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 13.19,
+    "end": 14.15,
+    "chunks": [
+      [
+        {
+          "text": "CHAAR",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "jodi",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "chappal.",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 14.4,
+    "end": 16.92,
+    "chunks": [
+      [
+        {
+          "text": "Lekin",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "shaam",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "ke",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "SAAT",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "bajte",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "hi…",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 17.06,
+    "end": 19.61,
+    "chunks": [
+      [
+        {
+          "text": "jab",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "lohe",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "ki",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "ghanti",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "pahaadon",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "mein",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "goonjti",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "thi…",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 19.82,
+    "end": 23.55,
+    "chunks": [
+      [
+        {
+          "text": "Kancha",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "Kaka",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "verandah",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "ki",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "rail",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "pe",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "PAANCH",
+          "colour": "red",
+          "bold": true
+        },
+        {
+          "text": "garam",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "laal",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "cha",
+          "colour": "amber",
+          "bold": true
+        }
+      ],
+      [
+        {
+          "text": "ke",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "cup",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "rakhte",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "the.",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 23.7,
+    "end": 25.88,
+    "chunks": [
+      [
+        {
+          "text": "Aur",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "unhone",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "mujhse",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "sirf",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "ek",
+          "colour": "amber",
+          "bold": true
+        },
+        {
+          "text": "hi",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "baat",
+          "colour": "amber",
+          "bold": true
+        }
+      ],
+      [
+        {
+          "text": "kahi",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "thi—",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 26.03,
+    "end": 29.33,
+    "chunks": [
+      [
+        {
+          "text": "“Aarav",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "babu…",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "agar",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "subah",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "PAANCHWA",
+          "colour": "red",
+          "bold": true
+        },
+        {
+          "text": "cup",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "khaali",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "mile,",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  },
+  {
+    "start": 29.59,
+    "end": 31.98,
+    "chunks": [
+      [
+        {
+          "text": "toh",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "puchhna",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "mat",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "kisne",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "piya.”",
+          "colour": "amber",
+          "bold": true
+        }
+      ]
+    ]
+  },
+  {
+    "start": 32.3,
+    "end": 34.34,
+    "chunks": [
+      [
+        {
+          "text": "Darjeeling",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "ki",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "dhundh",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "ko",
+          "colour": "white",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "GINTI",
+          "colour": "red",
+          "bold": true
+        },
+        {
+          "text": "pasand",
+          "colour": "white",
+          "bold": false
+        },
+        {
+          "text": "nahi.",
+          "colour": "white",
+          "bold": false
+        }
+      ]
+    ]
+  }
+]

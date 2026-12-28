@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "series_slug": "dhundh-ki-pukaar",
+  "title": "Dhundh Ki Pukaar",
+  "language": "Hinglish",
+  "resolution": {
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9",
+    "fps": 30
+  },
+  "layout": {
+    "orientation": "landscape",
+    "confirmation_status": "confirmed",
+    "confirmed_at": "2026-12-28",
+    "safe_margins": {"top": 42, "bottom": 48, "left": 72, "right": 72},
+    "caption_y_top": 918,
+    "serial_bug_y": 38,
+    "title_y": 54,
+    "rule_y": 248
+  },
+  "fonts": {
+    "caption": "Nunito-Bold.ttf",
+    "caption_bold": "Lato-Black.ttf",
+    "ui_bold": "Lato-Black.ttf",
+    "condensed": "bahnschrift.ttf",
+    "devanagari": "Nirmala.ttc",
+    "ui": "Lato-Bold.ttf"
+  },
+  "colours": {
+    "void": "#070606",
+    "night": "#090B13",
+    "deep": "#0E1625",
+    "indigo": "#111629",
+    "blue": "#192230",
+    "blue2": "#223653",
+    "slate": "#303945",
+    "steel": "#737A81",
+    "fog": "#A3AEB2",
+    "bone": "#CFCCC4",
+    "white": "#F7F4EE",
+    "amber": "#E2A23D",
+    "gold": "#DA9447",
+    "umber": "#572E1E",
+    "red": "#D83A32",
+    "pine": "#213A34",
+    "pine_dark": "#132421",
+    "wood": "#3A261E",
+    "wood_hi": "#6B452E",
+    "wood_lo": "#241713",
+    "outline": "#090A0E"
+  },
+  "captions": {
+    "enabled": true,
+    "font": "caption",
+    "bold_font": "caption_bold",
+    "font_size": 58,
+    "line_height": 76,
+    "stroke_width": 8,
+    "center_x": 0.5,
+    "center_y": 956,
+    "bottom_safe_margin": 54,
+    "max_words_per_chunk": 4,
+    "shadow": {
+      "dx": 5,
+      "dy": 6,
+      "alpha": 195
+    },
+    "animation": {
+      "word_rise_px": 10,
+      "word_reveal_s": 0.10,
+      "word_alpha_s": 0.055,
+      "chunk_rise_px": 11,
+      "chunk_reveal_s": 0.12,
+      "recenter_s": 0.085
+    },
+    "colours": {
+      "neutral": "white",
+      "count": "amber",
+      "object": "amber",
+      "danger": "red"
+    }
+  },
+  "typography": {
+    "serial_pill_size": 26,
+    "serial_title_size": 32,
+    "title_small_size": 30,
+    "title_devanagari_size": 118,
+    "number_big_size": 152,
+    "number_badge_size": 42,
+    "time_badge_size": 48
+  },
+  "transitions": {
+    "default": "hard_cut",
+    "allowed": ["hard_cut", "fade_out"],
+    "fade_in_s": 0.24,
+    "fade_out_duration_s": 0.55,
+    "fade_out_before_end_s": 0.62
+  },
+  "effects": {
+    "grade": {
+      "input_black": 2.0,
+      "input_range": 253.0,
+      "gamma": 0.965,
+      "contrast": 1.055,
+      "pivot": 0.5,
+      "saturation": 0.95
+    },
+    "vignette": {
+      "strength": 0.50,
+      "min": 0.40,
+      "power": 2.0,
+      "radius": 0.62
+    },
+    "flicker": {
+      "base": 0.994,
+      "amplitude": 0.006,
+      "speed": 5.4,
+      "phase": 0.4
+    },
+    "grain": {
+      "seed": 35,
+      "sigma": 1.9,
+      "patterns": 6,
+      "downscale": 2
+    }
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "voice_tempo": 1.07,
+    "voice_gain": 0.98,
+    "loudnorm": "I=-15:TP=-0.6:LRA=9",
+    "lead_in_s": 0.08,
+    "tail_s": 0.594,
+    "default_phrase_gap_s": 0.12,
+    "fade_in_s": 0.65,
+    "fade_out_s": 0.75,
+    "ducking": {
+      "amount": 0.34,
+      "sigma_s": 0.085,
+      "min_gain": 0.62
+    },
+    "bed": {
+      "drone_gain": 0.085,
+      "wind_gain": 0.048,
+      "seed": 35
+    },
+    "sfx": {
+      "whistle": {"gain": 0.038, "duration_s": 3.25},
+      "bell": {"gain": 0.145, "duration_s": 4.35},
+      "cup": {"gain": 0.068},
+      "boom": {"gain": 0.145, "duration_s": 2.1}
+    },
+    "encoder": {
+      "audio_bitrate": "192k"
+    }
+  },
+  "timing": {
+    "backend": "ffmpeg_silence",
+    "fallback": "ffmpeg_silence",
+    "asr_candidates": ["stable_ts", "whisperx"],
+    "stable_ts_model": "small",
+    "stable_ts_fallback_models": ["base"],
+    "stable_ts_devices": ["cuda", "cpu"],
+    "stable_ts_model_dir": ".models/whisper",
+    "silence_noise_db": -32,
+    "silence_min_s": 0.22,
+    "min_phrase_duration_s": 0.30,
+    "default_gap_to_next_s": 0.12
+  },
+  "render": {
+    "workers": "auto",
+    "max_workers": 4,
+    "cache_layers": true,
+    "layer_cache_version": 1,
+    "encoder": {
+      "prefer": "auto",
+      "pix_fmt": "yuv420p",
+      "cpu": {
+        "codec": "libx264",
+        "preset": "medium",
+        "crf": 18
+      },
+      "gpu": {
+        "codec": "h264_nvenc",
+        "preset": "p5",
+        "tune": "hq",
+        "rc": "vbr",
+        "cq": 19
+      }
+    },
+    "preview": {
+      "frames_per_shot": 1,
+      "sheet_columns": 4,
+      "thumb_width": 480,
+      "thumb_height": 270
+    },
+    "contact_sheet": {
+      "frames": 16,
+      "columns": 4,
+      "thumb_width": 480,
+      "thumb_height": 270
+    }
+  }
+}

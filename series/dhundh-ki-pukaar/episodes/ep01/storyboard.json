@@ -1,0 +1,1520 @@
+{
+  "schema_version": 1,
+  "series": "dhundh-ki-pukaar",
+  "episode": "ep01",
+  "title": "7 Baje Ki Ghanti — accepted 35-second hook",
+  "summary": "The accepted 35-second hook: four people, four beds, four slipper pairs, then a fifth tea cup and a warning about the fog.",
+  "approval": {
+    "status": "approved",
+    "approved_at": "2026-12-27T20:32:35+00:00",
+    "approved_by": "user"
+  },
+  "orientation_confirmed": true,
+  "legacy_exception": {
+    "enabled": true,
+    "reason": "Exact reconstruction of the user-accepted 35-second EP01 hook with pitch-preserving 1.07x VO timing.",
+    "accepted_script_sha256": "132B8692807CBCB30A62DF7051613A2DF776DFFF3D88831499B06F0612A92513",
+    "accepted_vo_sha256": "7D7CCB936517E85C01FF407539A3F33527EBFDF83EB83920503B4EA0073DD7C5",
+    "actual_script_sha256": "132B8692807CBCB30A62DF7051613A2DF776DFFF3D88831499B06F0612A92513",
+    "actual_vo_sha256": "7D7CCB936517E85C01FF407539A3F33527EBFDF83EB83920503B4EA0073DD7C5"
+  },
+  "timing": {
+    "mode": "legacy_explicit_timeline",
+    "duration_s": 35.0,
+    "fps": 30,
+    "script_path": "raw/ep01.txt",
+    "vo_path": "raw/ep01.mp3",
+    "caption_source": "accepted_ep01_exact_captions",
+    "caption_cache": "generated/captions.timed.json"
+  },
+  "characters": [
+    {
+      "id": "aarav",
+      "visual_status": "approved"
+    },
+    {
+      "id": "mina-mashi",
+      "visual_status": "approved"
+    },
+    {
+      "id": "kancha-kaka",
+      "visual_status": "approved"
+    },
+    {
+      "id": "pemba",
+      "visual_status": "approved"
+    },
+    {
+      "id": "naam-chor",
+      "visual_status": "partial_only",
+      "note": "Silhouette and pale eyes only; no full reveal."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 3.33,
+      "summary": "Bungalow exterior under the moon; four amber-window silhouettes; title card.",
+      "scene": {
+        "type": "bungalow_exterior",
+        "params": {
+          "window_figures": 4
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.075,
+        "cx": 0.5,
+        "cy": 0.53,
+        "easing": "smoothstep"
+      },
+      "transition_in": "fade_in",
+      "transition_out": "hard_cut",
+      "visual_note": "Establish the four-person household before the count breaks."
+    },
+    {
+      "id": "S02",
+      "start": 3.33,
+      "end": 5.49,
+      "summary": "Tighter push-in on the bungalow window; large amber 4 count badge.",
+      "scene": {
+        "type": "bungalow_exterior",
+        "params": {
+          "window_figures": 4
+        }
+      },
+      "camera": {
+        "zoom_from": 1.44,
+        "zoom_to": 1.54,
+        "cx": 0.51,
+        "cy": 0.49,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Count badge 4 must remain crisp over the amber window."
+    },
+    {
+      "id": "S03",
+      "start": 5.49,
+      "end": 5.89,
+      "summary": "Aarav portrait; 'Main.'",
+      "scene": {
+        "type": "character_portrait",
+        "character": "aarav",
+        "params": {
+          "closeup": false
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.025,
+        "cx": 0.5,
+        "cy": 0.5,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "One-beat identity portrait."
+    },
+    {
+      "id": "S04",
+      "start": 5.89,
+      "end": 6.89,
+      "summary": "Mina Mashi portrait.",
+      "scene": {
+        "type": "character_portrait",
+        "character": "mina-mashi",
+        "params": {
+          "closeup": false
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.03,
+        "cx": 0.5,
+        "cy": 0.5,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Stern, warm aunt; white sari and red bindi."
+    },
+    {
+      "id": "S05",
+      "start": 6.89,
+      "end": 8.55,
+      "summary": "Kancha Kaka portrait.",
+      "scene": {
+        "type": "character_portrait",
+        "character": "kancha-kaka",
+        "params": {
+          "closeup": false
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.035,
+        "cx": 0.5,
+        "cy": 0.5,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Quiet caretaker in ochre-brown clothing."
+    },
+    {
+      "id": "S06",
+      "start": 8.55,
+      "end": 11.17,
+      "summary": "Pemba portrait.",
+      "scene": {
+        "type": "character_portrait",
+        "character": "pemba",
+        "params": {
+          "closeup": false
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.045,
+        "cx": 0.5,
+        "cy": 0.5,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Young housekeeper in dark green jacket."
+    },
+    {
+      "id": "S07",
+      "start": 11.17,
+      "end": 12.19,
+      "summary": "Four full-body figures under the moon, each with a numbered count badge.",
+      "scene": {
+        "type": "four_figures",
+        "characters": [
+          "aarav",
+          "mina-mashi",
+          "kancha-kaka",
+          "pemba"
+        ],
+        "params": {
+          "number_badges": true
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.04,
+        "cx": 0.5,
+        "cy": 0.55,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Chapter-tableau view of the four-person count."
+    },
+    {
+      "id": "S08",
+      "start": 12.19,
+      "end": 13.18,
+      "summary": "Overhead four-bed room; four sleeping figures and count badges.",
+      "scene": {
+        "type": "bedroom_four_beds",
+        "characters": [
+          "aarav",
+          "mina-mashi",
+          "kancha-kaka",
+          "pemba"
+        ],
+        "params": {
+          "number_badges": true
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.045,
+        "cx": 0.5,
+        "cy": 0.55,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Second count: four beds."
+    },
+    {
+      "id": "S09",
+      "start": 13.18,
+      "end": 14.39,
+      "summary": "Doorway with warm under-door light and four numbered pairs of slippers.",
+      "scene": {
+        "type": "doorway_chappals",
+        "params": {
+          "pairs": 4,
+          "number_badges": true
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.05,
+        "cx": 0.5,
+        "cy": 0.55,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Third count: four pairs of slippers."
+    },
+    {
+      "id": "S10",
+      "start": 14.39,
+      "end": 19.8,
+      "summary": "Hanging iron bell on the verandah; 07:00 PM badge; bell tolls and sound rings spread.",
+      "scene": {
+        "type": "verandah_bell",
+        "params": {
+          "toll_time": 17.05,
+          "ring_until": 18.65,
+          "rest_swing": 1.1
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.085,
+        "cx": 0.5,
+        "cy": 0.5,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Bell swings after the 17.05s toll; amber rings fade over 1.55s."
+    },
+    {
+      "id": "S11",
+      "start": 19.8,
+      "end": 23.69,
+      "summary": "Five red tea cups land one by one on the verandah rail; the fifth ring turns crimson.",
+      "scene": {
+        "type": "verandah_five_cups",
+        "params": {
+          "count": 5,
+          "cup_times": [
+            20.02,
+            20.47,
+            20.92,
+            21.37,
+            21.72
+          ],
+          "final_ring_colour": "red"
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.05,
+        "cx": 0.5,
+        "cy": 0.56,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Count mismatch payoff: 4 expected, 5 shown. Fifth count ring uses crimson."
+    },
+    {
+      "id": "S12",
+      "start": 23.69,
+      "end": 26.01,
+      "summary": "Closer Kancha Kaka portrait delivering the warning.",
+      "scene": {
+        "type": "character_portrait",
+        "character": "kancha-kaka",
+        "params": {
+          "closeup": true
+        }
+      },
+      "camera": {
+        "zoom_from": 1.2,
+        "zoom_to": 1.32,
+        "cx": 0.5,
+        "cy": 0.5,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Hold on the warning; no mouth animation or gore."
+    },
+    {
+      "id": "S13",
+      "start": 26.01,
+      "end": 29.57,
+      "summary": "One steaming fifth cup on the verandah rail; faint fog silhouette behind it.",
+      "scene": {
+        "type": "verandah_single_cup",
+        "character": "naam-chor",
+        "params": {
+          "stage": 0,
+          "eye_alpha": 0.0,
+          "dry": false
+        }
+      },
+      "camera": {
+        "zoom_from": 1.0,
+        "zoom_to": 1.045,
+        "cx": 0.5,
+        "cy": 0.55,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Threat withheld as a barely visible silhouette."
+    },
+    {
+      "id": "S14",
+      "start": 29.57,
+      "end": 32.28,
+      "summary": "Silhouette larger; two pale eyes fade in from 30.58s; cup still hot.",
+      "scene": {
+        "type": "verandah_single_cup",
+        "character": "naam-chor",
+        "params": {
+          "stage": 1,
+          "eye_alpha_from": 0.0,
+          "eye_alpha_to": 1.0,
+          "eye_reveal_start": 30.58,
+          "eye_reveal_duration": 0.55,
+          "dry": false
+        }
+      },
+      "camera": {
+        "zoom_from": 1.05,
+        "zoom_to": 1.11,
+        "cx": 0.5,
+        "cy": 0.55,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "visual_note": "Eye reveal is gradual; cup remains hot."
+    },
+    {
+      "id": "S15",
+      "start": 32.28,
+      "end": 35.0,
+      "summary": "Dry/dark fifth cup with muddy thumbprint; eyes remain; final warning and fade out.",
+      "scene": {
+        "type": "verandah_single_cup",
+        "character": "naam-chor",
+        "params": {
+          "stage": 2,
+          "eye_alpha": 1.0,
+          "dry": true
+        }
+      },
+      "camera": {
+        "zoom_from": 1.08,
+        "zoom_to": 1.14,
+        "cx": 0.5,
+        "cy": 0.55,
+        "easing": "smoothstep"
+      },
+      "transition_in": "hard_cut",
+      "transition_out": "fade_out",
+      "visual_note": "Final anomaly: steaming cup becomes dry/dark; muddy thumbprint; fade to dark."
+    }
+  ],
+  "overlays": [
+    {
+      "type": "title",
+      "start": 0.18,
+      "end": 3.16,
+      "fade_s": 0.35,
+      "eyebrow": "KAHANI NO. 01",
+      "title": "धुंध की पुकार",
+      "rule_y": 248
+    },
+    {
+      "type": "serial_bug",
+      "start": 3.33,
+      "end": 34.45,
+      "fade_in_s": 0.25,
+      "fade_out_s": 0.35,
+      "pill": "PART 01",
+      "title": "  DHUNDH KI PUKAAR",
+      "y": 38
+    },
+    {
+      "type": "big_count",
+      "start": 3.34,
+      "end": 5.44,
+      "fade_s": 0.16,
+      "text": "4",
+      "cx": 960,
+      "cy": 172,
+      "radius": 82,
+      "colour": "amber"
+    },
+    {
+      "type": "time_badge",
+      "start": 14.45,
+      "end": 19.74,
+      "fade_s": 0.2,
+      "text": "07:00 PM",
+      "box": [
+        1432,
+        42,
+        1788,
+        122
+      ],
+      "dot_colour": "red",
+      "border_colour": "amber"
+    },
+    {
+      "type": "fade_in",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "type": "fade_out",
+      "start": 34.38,
+      "end": 34.93
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.08,
+      "end": 3.1,
+      "tokens": [
+        "Bhimkhola",
+        "Tea",
+        "Estate",
+        "ke",
+        "is",
+        "purane",
+        "bungalow",
+        "mein…"
+      ],
+      "chunks": [
+        [
+          {
+            "text": "Bhimkhola",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "Tea",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "Estate",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          }
+        ],
+        [
+          {
+            "text": "ke",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "is",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "purane",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "bungalow",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "mein…",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 3.34,
+      "end": 5.29,
+      "tokens": [
+        "us",
+        "raat",
+        "sirf",
+        "CHAAR",
+        "log",
+        "zinda",
+        "the."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "us",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "raat",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "sirf",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "CHAAR",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "log",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "zinda",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "the.",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.5,
+      "end": 5.8,
+      "tokens": [
+        "Main."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "Main.",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.92,
+      "end": 6.78,
+      "tokens": [
+        "Meri",
+        "Mina",
+        "Mashi."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "Meri",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "Mina",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "Mashi.",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          }
+        ]
+      ]
+    },
+    {
+      "start": 6.9,
+      "end": 8.44,
+      "tokens": [
+        "Purane",
+        "caretaker",
+        "Kancha",
+        "Kaka."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "Purane",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "caretaker",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "Kancha",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "Kaka.",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          }
+        ]
+      ]
+    },
+    {
+      "start": 8.56,
+      "end": 10.36,
+      "tokens": [
+        "Aur",
+        "kaam",
+        "karne",
+        "wala",
+        "ladka",
+        "Pemba."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "Aur",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "kaam",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "karne",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "wala",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "ladka",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "Pemba.",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          }
+        ]
+      ]
+    },
+    {
+      "start": 11.18,
+      "end": 12.07,
+      "tokens": [
+        "CHAAR",
+        "log."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "CHAAR",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "log.",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.2,
+      "end": 13.06,
+      "tokens": [
+        "CHAAR",
+        "bistar."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "CHAAR",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "bistar.",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 13.19,
+      "end": 14.15,
+      "tokens": [
+        "CHAAR",
+        "jodi",
+        "chappal."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "CHAAR",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "jodi",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "chappal.",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.4,
+      "end": 16.92,
+      "tokens": [
+        "Lekin",
+        "shaam",
+        "ke",
+        "SAAT",
+        "bajte",
+        "hi…"
+      ],
+      "chunks": [
+        [
+          {
+            "text": "Lekin",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "shaam",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "ke",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "SAAT",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "bajte",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "hi…",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.06,
+      "end": 19.61,
+      "tokens": [
+        "jab",
+        "lohe",
+        "ki",
+        "ghanti",
+        "pahaadon",
+        "mein",
+        "goonjti",
+        "thi…"
+      ],
+      "chunks": [
+        [
+          {
+            "text": "jab",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "lohe",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "ki",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "ghanti",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "pahaadon",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "mein",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "goonjti",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "thi…",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 19.82,
+      "end": 23.55,
+      "tokens": [
+        "Kancha",
+        "Kaka",
+        "verandah",
+        "ki",
+        "rail",
+        "pe",
+        "PAANCH",
+        "garam",
+        "laal",
+        "cha",
+        "ke",
+        "cup",
+        "rakhte",
+        "the."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "Kancha",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "Kaka",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "verandah",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "ki",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "rail",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "pe",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "PAANCH",
+            "role": "danger",
+            "colour": "red",
+            "bold": true
+          },
+          {
+            "text": "garam",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "laal",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "cha",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          }
+        ],
+        [
+          {
+            "text": "ke",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "cup",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "rakhte",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "the.",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 23.7,
+      "end": 25.88,
+      "tokens": [
+        "Aur",
+        "unhone",
+        "mujhse",
+        "sirf",
+        "ek",
+        "hi",
+        "baat",
+        "kahi",
+        "thi—"
+      ],
+      "chunks": [
+        [
+          {
+            "text": "Aur",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "unhone",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "mujhse",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "sirf",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "ek",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          },
+          {
+            "text": "hi",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "baat",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          }
+        ],
+        [
+          {
+            "text": "kahi",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "thi—",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 26.03,
+      "end": 29.33,
+      "tokens": [
+        "“Aarav",
+        "babu…",
+        "agar",
+        "subah",
+        "PAANCHWA",
+        "cup",
+        "khaali",
+        "mile,"
+      ],
+      "chunks": [
+        [
+          {
+            "text": "“Aarav",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "babu…",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "agar",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "subah",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "PAANCHWA",
+            "role": "danger",
+            "colour": "red",
+            "bold": true
+          },
+          {
+            "text": "cup",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "khaali",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "mile,",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    },
+    {
+      "start": 29.59,
+      "end": 31.98,
+      "tokens": [
+        "toh",
+        "puchhna",
+        "mat",
+        "kisne",
+        "piya.”"
+      ],
+      "chunks": [
+        [
+          {
+            "text": "toh",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "puchhna",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "mat",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "kisne",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "piya.”",
+            "role": "amber",
+            "colour": "amber",
+            "bold": true
+          }
+        ]
+      ]
+    },
+    {
+      "start": 32.3,
+      "end": 34.34,
+      "tokens": [
+        "Darjeeling",
+        "ki",
+        "dhundh",
+        "ko",
+        "GINTI",
+        "pasand",
+        "nahi."
+      ],
+      "chunks": [
+        [
+          {
+            "text": "Darjeeling",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "ki",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "dhundh",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "ko",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "GINTI",
+            "role": "danger",
+            "colour": "red",
+            "bold": true
+          },
+          {
+            "text": "pasand",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          },
+          {
+            "text": "nahi.",
+            "role": "neutral",
+            "colour": "white",
+            "bold": false
+          }
+        ]
+      ]
+    }
+  ],
+  "caption_rules": {
+    "max_words_per_chunk": 4,
+    "wording_source": "raw/ep01.txt",
+    "preserve_exact_script_tokens": true
+  },
+  "audio": {
+    "mode": "legacy_explicit_timeline",
+    "duration_s": 35.0,
+    "tempo": 1.07,
+    "lead_in_s": 0.08,
+    "tail_s": 0.594,
+    "groups": [
+      [
+        "P01",
+        0.122857,
+        3.367279
+      ],
+      [
+        "P02",
+        3.942041,
+        6.057687
+      ],
+      [
+        "P03",
+        6.694739,
+        7.03551
+      ],
+      [
+        "P04",
+        7.572948,
+        8.520249
+      ],
+      [
+        "P05",
+        9.005986,
+        10.672177
+      ],
+      [
+        "P06",
+        11.108639,
+        13.059433
+      ],
+      [
+        "P07",
+        14.989615,
+        15.966054
+      ],
+      [
+        "P08",
+        16.457256,
+        17.408435
+      ],
+      [
+        "P09",
+        17.992812,
+        19.051995
+      ],
+      [
+        "P10",
+        20.539864,
+        23.26195
+      ],
+      [
+        "P11",
+        23.44254,
+        26.197755
+      ],
+      [
+        "P12",
+        26.981973,
+        31.010612
+      ],
+      [
+        "P13",
+        31.592562,
+        33.948844
+      ],
+      [
+        "P14",
+        34.446304,
+        38.016576
+      ],
+      [
+        "P15",
+        38.463061,
+        41.061497
+      ],
+      [
+        "P16",
+        41.396281,
+        43.674739
+      ]
+    ],
+    "gaps": [
+      0.08,
+      0.22,
+      0.18,
+      0.1,
+      0.1,
+      0.1,
+      0.8,
+      0.1,
+      0.1,
+      0.22,
+      0.12,
+      0.18,
+      0.12,
+      0.12,
+      0.22,
+      0.28,
+      0.594
+    ],
+    "cues": [
+      {
+        "type": "whistle",
+        "at": 0.18,
+        "duration_s": 3.25,
+        "gain": 0.038
+      },
+      {
+        "type": "bell",
+        "at": 17.05,
+        "duration_s": 4.35,
+        "gain": 0.145
+      },
+      {
+        "type": "cup_landing",
+        "at": 20.02,
+        "gain": 0.068,
+        "final": false
+      },
+      {
+        "type": "cup_landing",
+        "at": 20.47,
+        "gain": 0.068,
+        "final": false
+      },
+      {
+        "type": "cup_landing",
+        "at": 20.92,
+        "gain": 0.068,
+        "final": false
+      },
+      {
+        "type": "cup_landing",
+        "at": 21.37,
+        "gain": 0.068,
+        "final": false
+      },
+      {
+        "type": "cup_landing",
+        "at": 21.72,
+        "gain": 0.068,
+        "final": true
+      },
+      {
+        "type": "boom",
+        "at": 21.72,
+        "duration_s": 1.6,
+        "gain": 0.105
+      },
+      {
+        "type": "boom",
+        "at": 32.28,
+        "duration_s": 2.1,
+        "gain": 0.145
+      },
+      {
+        "type": "silence_pocket",
+        "start": 31.88,
+        "end": 32.2,
+        "ramp_s": 0.16,
+        "gain": 0.06
+      }
+    ]
+  },
+  "new_visuals_needed": [],
+  "visual_components_used": [
+    "bungalow_exterior",
+    "character_portrait",
+    "four_figures",
+    "bedroom_four_beds",
+    "doorway_chappals",
+    "verandah_bell",
+    "verandah_five_cups",
+    "verandah_single_cup"
+  ]
+}

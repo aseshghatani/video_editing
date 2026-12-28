@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "series": "<series-slug>",
+  "notes": "Add approved characters here. Keep in sync with characters.md.",
+  "characters": []
+}
